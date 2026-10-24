@@ -129,14 +129,28 @@ const SEO_DATA = {
     resize: {
       title: "Resize Image & Change Resolution Online | Pixel Normal Edit",
       desc: "Tool to quickly scale, zoom, or change image width and height pixel resolutions on any device.",
-      keywords: "resize image online, change photo dimensions, scale image, image resolution changer, pixel resizer",
+      p2: "Scale up small pixel art for a game, or shrink heavy photos before uploading them to a website. You choose the interpolation method, the output format and the quality — everything runs inside your browser.",
+      keywords: "resize image online, change photo dimensions, scale image, image resolution changer, pixel resizer, resize image to exact pixels, batch resize images, resize image for instagram, resize photo without losing quality",
       h1: "Resize Image & Change Resolution Online",
       features: [
-        { title: "Pixel-Perfect Resizing", desc: "Scale by exact pixel dimensions or percentages with aspect ratio lock." },
-        { title: "Nearest Neighbor & Bilinear", desc: "Choose nearest neighbor interpolation for pixel art or smooth scaling for photos." }
+        { title: "Pixel-Perfect Resizing", desc: "Type any width and height, or use the presets 1920×1080, 1280×720, 800×600 and 512×512 for social posts and thumbnails." },
+        { title: "Lock Aspect Ratio", desc: "Keep the original ratio locked so portraits, logos and product photos are never stretched or squashed." },
+        { title: "Batch Resize with ZIP Export", desc: "Drop dozens of images at once, apply the same size to every file, then download them together in a single ZIP archive." },
+        { title: "PNG, JPG or WebP Output", desc: "Pick the output format and fine-tune the quality slider — WebP for the smallest web files, PNG for transparency, JPG for photos." },
+        { title: "Nearest Neighbor & Smooth Scaling", desc: "Nearest-neighbor interpolation keeps pixel art crisp and blocky, while smooth interpolation keeps photos natural." },
+        { title: "100% Local and Private", desc: "Images are decoded, resized and encoded in your browser with Canvas and WebAssembly. Nothing is uploaded to a server." }
+      ],
+      steps: [
+        { title: "Upload your images", desc: "Drag & drop PNG, JPG, WebP, GIF, AVIF or HEIC files, or click the upload box. Turn on Advanced mode for HEIC, AVIF and TIFF." },
+        { title: "Set the new size", desc: "Enter the width and height, keep the ratio locked, or hit a preset. The original size of the first image is filled in for you." },
+        { title: "Resize and download", desc: "Click Resize, preview the result, choose the format and quality, then download a single image or the whole batch as a ZIP." }
       ],
       faqs: [
-        { q: "Can I keep the aspect ratio when resizing?", a: "Yes, you can lock aspect ratio to scale width and height proportionally." }
+        { q: "Will resizing reduce image quality?", a: "Shrinking keeps an image sharp. Enlarging cannot invent missing detail, so upscale in small steps and use nearest-neighbor for pixel art and smooth interpolation for photos." },
+        { q: "Can I resize several images at once?", a: "Yes. Every uploaded image is resized in one click with the same dimensions, and the results can be downloaded as a single ZIP file." },
+        { q: "What is the maximum image size?", a: "You can enter any width and height. Images larger than 8192 px per side show a warning because browsers may run out of memory while processing them." },
+        { q: "Which formats can I export?", a: "PNG for lossless quality and transparency, JPG for small photos, and WebP for the best size-to-quality ratio on the web." },
+        { q: "Are my photos uploaded anywhere?", a: "No. Everything is processed locally on your device, so your files never leave your browser." }
       ]
     },
     crop: {
@@ -264,14 +278,28 @@ const SEO_DATA = {
     resize: {
       title: "Đổi Kích Thước Ảnh, Đổi Độ Phân Giải Width Height | Pixel Normal Edit",
       desc: "Công cụ phóng to, thu nhỏ hoặc đổi độ phân giải width height nhanh chóng trên mọi thiết bị.",
-      keywords: "đổi kích thước ảnh, thay đổi độ phân giải, phóng to ảnh, thu nhỏ ảnh, resize ảnh online",
+      p2: "Bạn có thể phóng to ảnh pixel art nhỏ để dùng trong game, hoặc thu nhỏ ảnh nặng trước khi đưa lên website. Bạn chủ động chọn thuật toán nội suy, định dạng xuất và chất lượng — toàn bộ xử lý ngay trong trình duyệt.",
+      keywords: "đổi kích thước ảnh, thay đổi độ phân giải, phóng to ảnh, thu nhỏ ảnh, resize ảnh online, resize ảnh theo pixel, resize hàng loạt, đổi kích thước ảnh instagram",
       h1: "Thay Đổi Kích Thước & Độ Phân Giải Ảnh Trực Tuyến",
       features: [
-        { title: "Chuẩn Xác Từng Pixel", desc: "Tùy chỉnh độ rộng, độ cao theo pixel hoặc tỷ lệ phần trăm." },
-        { title: "Khóa Tỷ Lệ Khung Hình", desc: "Giữ nguyên tỷ lệ gốc tránh làm méo mó hình ảnh." }
+        { title: "Chuẩn Xác Từng Pixel", desc: "Nhập width và height tuỳ ý, hoặc dùng preset 1920×1080, 1280×720, 800×600 và 512×512 cho ảnh đăng mạng xã hội và thumbnail." },
+        { title: "Khóa Tỷ Lệ Khung Hình", desc: "Giữ nguyên tỷ lệ gốc để ảnh chân dung, logo và ảnh sản phẩm không bị kéo giãn hay méo." },
+        { title: "Resize Hàng Loạt, Xuất ZIP", desc: "Kéo thả hàng chục ảnh cùng lúc, áp dụng một kích thước cho tất cả rồi tải về chung trong một file ZIP." },
+        { title: "Xuất PNG, JPG hoặc WebP", desc: "Chọn định dạng đầu ra và tinh chỉnh chất lượng — WebP cho file web nhẹ nhất, PNG khi cần nền trong suốt, JPG cho ảnh chụp." },
+        { title: "Phù Hợp Cả Pixel Art", desc: "Nearest-neighbor giữ ảnh pixel sắc nét, không bị nhoè; nội suy mượt giữ ảnh chụp tự nhiên." },
+        { title: "Xử Lý 100% Tại Máy", desc: "Ảnh được giải mã, resize và mã hoá ngay trong trình duyệt bằng Canvas và WebAssembly. Không upload lên server." }
+      ],
+      steps: [
+        { title: "Tải ảnh lên", desc: "Kéo thả file PNG, JPG, WebP, GIF, AVIF hoặc HEIC, hoặc bấm vào khung tải lên. Bật Advanced mode cho HEIC, AVIF và TIFF." },
+        { title: "Nhập kích thước mới", desc: "Nhập width và height, giữ khoá tỷ lệ hoặc chọn preset. Kích thước ảnh đầu tiên được điền sẵn giúp bạn." },
+        { title: "Resize và tải về", desc: "Bấm Resize, xem trước kết quả, chọn định dạng và chất lượng, rồi tải từng ảnh hoặc cả loạt dưới dạng ZIP." }
       ],
       faqs: [
-        { q: "Có làm mờ ảnh khi thu nhỏ không?", a: "Thuật toán xử lý pixel giữ cho đường nét luôn rõ ràng, đặc biệt với Pixel Art." }
+        { q: "Resize có làm giảm chất lượng ảnh không?", a: "Thu nhỏ ảnh vẫn giữ độ nét. Phóng to không thể tạo thêm chi tiết bị mất, nên hãy phóng từng bước nhỏ; dùng nearest-neighbor cho pixel art và nội suy mượt cho ảnh chụp." },
+        { q: "Có resize được nhiều ảnh cùng lúc không?", a: "Có. Mọi ảnh đã tải lên được resize cùng một kích thước chỉ với một cú nhấp, và tải về chung trong một file ZIP." },
+        { q: "Kích thước ảnh tối đa là bao nhiêu?", a: "Bạn có thể nhập width và height tuỳ ý. Ảnh lớn hơn 8192 px mỗi cạnh sẽ hiện cảnh báo vì trình duyệt có thể hết bộ nhớ khi xử lý." },
+        { q: "Xuất được những định dạng nào?", a: "PNG cho chất lượng không mất dữ liệu và nền trong suốt, JPG cho ảnh chụp dung lượng nhỏ, WebP cho tỷ lệ dung lượng/chất lượng tốt nhất trên web." },
+        { q: "Ảnh của tôi có bị upload lên đâu không?", a: "Không. Mọi thứ xử lý ngay trên thiết bị của bạn, file không bao giờ rời khỏi trình duyệt." }
       ]
     },
     crop: {
@@ -741,6 +769,18 @@ ${JSON.stringify(JSON.parse(webPageSchema), null, 2)}
     `;
   }
 
+  let stepsHtml = '';
+  if (data.steps && data.steps.length > 0) {
+    stepsHtml = `
+      <section style="margin-top: 1.5rem;">
+        <h2>${lang === 'vi' ? 'Cách Sử Dụng' : (lang === 'id' ? 'Cara Menggunakan' : (lang === 'ru' ? 'Как пользоваться' : (lang === 'th' ? 'วิธีใช้งาน' : 'How to Use')))}</h2>
+        <ol>
+          ${data.steps.map(step => `<li><strong>${step.title}:</strong> ${step.desc}</li>`).join('\n          ')}
+        </ol>
+      </section>
+    `;
+  }
+
   let faqsHtml = '';
   if (data.faqs && data.faqs.length > 0) {
     faqsHtml = `
@@ -765,8 +805,10 @@ ${JSON.stringify(JSON.parse(webPageSchema), null, 2)}
       <header>
         <h1>${data.h1 || data.title}</h1>
         <p>${data.desc}</p>
+        ${data.p2 ? `<p>${data.p2}</p>` : ''}
       </header>
       ${featuresHtml}
+      ${stepsHtml}
       ${faqsHtml}
       ${internalLinks}
       <footer style="margin-top: 2rem; border-top: 1px solid #ddd; padding-top: 1rem; color: #888; font-size: 0.875rem;">

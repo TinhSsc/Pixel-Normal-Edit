@@ -1,6 +1,6 @@
 import { t } from '../../../i18n/i18n.js';
 
-export default function SEOContentBlock({ title, description, features, faqs }) {
+export default function SEOContentBlock({ title, description, features, steps, faqs }) {
   let schema = null;
   if (faqs && faqs.length > 0) {
     schema = {
@@ -28,7 +28,7 @@ export default function SEOContentBlock({ title, description, features, faqs }) 
       
       {features && features.length > 0 && (
         <div style={{ marginBottom: '32px' }}>
-          <h2 style={{ fontSize: '20px', marginBottom: '12px' }}>{t('seo.features') || "Key Features"}</h2>
+          <h2 style={{ fontSize: '20px', marginBottom: '12px' }}>{t('seo.features', 'Key Features')}</h2>
           <ul style={{ paddingLeft: '20px', color: 'var(--text-muted)' }}>
             {features.map((feat, index) => (
               <li key={index} style={{ marginBottom: '8px' }}>
@@ -36,6 +36,19 @@ export default function SEOContentBlock({ title, description, features, faqs }) 
               </li>
             ))}
           </ul>
+        </div>
+      )}
+
+      {steps && steps.length > 0 && (
+        <div style={{ marginBottom: '32px' }}>
+          <h2 style={{ fontSize: '20px', marginBottom: '12px' }}>{t('seo.howto', 'How to use')}</h2>
+          <ol style={{ paddingLeft: '20px', color: 'var(--text-muted)' }}>
+            {steps.map((step, index) => (
+              <li key={index} style={{ marginBottom: '8px' }}>
+                <strong>{step.title}:</strong> {step.desc}
+              </li>
+            ))}
+          </ol>
         </div>
       )}
 

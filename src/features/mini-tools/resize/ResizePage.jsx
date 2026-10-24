@@ -337,11 +337,30 @@ export default function ResizePage() {
 
       <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '0 24px 80px' }}>
         <SEOContentBlock 
-          title={t('seo.resize.h2') || "Tiện ích Resize kích thước ảnh"}
-          description={t('seo.resize.p1') || "Cho dù bạn cần Resize ảnh để đăng Facebook, Instagram, hoặc làm banner quảng cáo, trình thay đổi kích thước của chúng tôi sẽ giúp bạn thao tác chuẩn xác tới từng Pixel."}
+          title={t('seo.resize.h2', 'Resize images to any size, down to the exact pixel')}
+          description={[
+            t('seo.resize.p1', 'Whether you need a 1200×628 cover for Facebook, a 1080×1080 post for Instagram, or a banner that must fit an exact slot, this resizer lets you set the width and height precisely to the pixel.'),
+            t('seo.resize.p2', 'Scale up small pixel art for a game, or shrink heavy photos before uploading them to a website. You choose the interpolation method, the output format and the quality — and the whole process runs inside your browser.')
+          ].join(' ')}
           features={[
-            { title: t('seo.resize.f1.title') || "Giữ nguyên tỷ lệ", desc: t('seo.resize.f1.desc') || "Bảo toàn Aspect Ratio gốc để ảnh không bị méo lệch sau khi thu phóng." },
-            { title: t('seo.resize.f2.title') || "Tuỳ chọn thuật toán", desc: t('seo.resize.f2.desc') || "Hỗ trợ Pixelated (Dành cho Pixel Art) và Smooth (Dành cho ảnh thường)." }
+            { title: t('seo.resize.f1.title', 'Exact pixel dimensions'), desc: t('seo.resize.f1.desc', 'Type any width and height, or use the presets 1920×1080, 1280×720, 800×600 and 512×512 for social posts and thumbnails.') },
+            { title: t('seo.resize.f2.title', 'Lock aspect ratio'), desc: t('seo.resize.f2.desc', 'Keep the original ratio locked so portraits, logos and product photos are never stretched or squashed.') },
+            { title: t('seo.resize.f3.title', 'Batch resize with ZIP export'), desc: t('seo.resize.f3.desc', 'Drop dozens of images at once, apply the same size to every file, then download them together in a single ZIP archive.') },
+            { title: t('seo.resize.f4.title', 'PNG, JPG or WebP output'), desc: t('seo.resize.f4.desc', 'Pick the output format and fine-tune the quality slider — WebP for the smallest web files, PNG for transparency, JPG for photos.') },
+            { title: t('seo.resize.f5.title', 'Pixel-art friendly scaling'), desc: t('seo.resize.f5.desc', 'Nearest-neighbor interpolation keeps pixel art crisp and blocky, while smooth interpolation keeps photos natural.') },
+            { title: t('seo.resize.f6.title', '100% local and private'), desc: t('seo.resize.f6.desc', 'Images are decoded, resized and encoded in your browser with Canvas and WebAssembly. Nothing is uploaded to a server.') }
+          ]}
+          steps={[
+            { title: t('seo.resize.step1.title', 'Upload your images'), desc: t('seo.resize.step1.desc', 'Drag & drop PNG, JPG, WebP, GIF, AVIF or HEIC files, or click the upload box. Turn on Advanced mode for HEIC, AVIF and TIFF.') },
+            { title: t('seo.resize.step2.title', 'Set the new size'), desc: t('seo.resize.step2.desc', 'Enter the width and height, keep the ratio locked, or hit a preset. The original size of the first image is filled in for you.') },
+            { title: t('seo.resize.step3.title', 'Resize and download'), desc: t('seo.resize.step3.desc', 'Click Resize, preview the result, choose the format and quality, then download a single image or the whole batch as a ZIP.') }
+          ]}
+          faqs={[
+            { q: t('seo.resize.faq1.q', 'Will resizing reduce image quality?'), a: t('seo.resize.faq1.a', 'Shrinking keeps an image sharp. Enlarging cannot invent missing detail, so upscale in small steps and use nearest-neighbor for pixel art and smooth interpolation for photos.') },
+            { q: t('seo.resize.faq2.q', 'Can I resize several images at once?'), a: t('seo.resize.faq2.a', 'Yes. Every uploaded image is resized in one click with the same dimensions, and the results can be downloaded as a single ZIP file.') },
+            { q: t('seo.resize.faq3.q', 'What is the maximum image size?'), a: t('seo.resize.faq3.a', 'You can enter any width and height. Images larger than 8192 px per side show a warning because browsers may run out of memory while processing them.') },
+            { q: t('seo.resize.faq4.q', 'Which formats can I export?'), a: t('seo.resize.faq4.a', 'PNG for lossless quality and transparency, JPG for small photos, and WebP for the best size-to-quality ratio on the web.') },
+            { q: t('seo.resize.faq5.q', 'Are my photos uploaded anywhere?'), a: t('seo.resize.faq5.a', 'No. Everything is processed locally on your device, so your files never leave your browser.') }
           ]}
         />
         <RelatedTools currentTool="resize" />
