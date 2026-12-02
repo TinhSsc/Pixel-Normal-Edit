@@ -14,6 +14,9 @@ concurrency:
   group: production
   cancel-in-progress: false
 
+env:
+  PRODUCTION_URL: https://pixel-normal-edit.vercel.app
+
 jobs:
   verify:
     uses: ./.github/workflows/ci.yml
@@ -72,10 +75,14 @@ jobs:
           VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
           VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
 
-      - name: Smoke check
-        run: node scripts/check-deploy.mjs
+      - name: Smoke check production alias
+        # Deployment URL riêng của Vercel bật Authentication (302 -> sso-api),
+        # nên phải kiểm tra alias production — đúng cái người dùng truy cập.
+        run: |
+          sleep 5
+          node scripts/check-deploy.mjs
         env:
-          URL: ${{ steps.deploy.outputs.url }}
+          URL: ${{ env.PRODUCTION_URL }}
           EXPECTED_SHA: ${{ github.sha }}
 
       - name: Remember last good deployment

@@ -1,17 +1,18 @@
 const urlArg = process.env.URL
 const expectedSha = process.env.EXPECTED_SHA
 const checkHeaders = process.env.SKIP_HEADERS !== '1'
+const skipVersion = process.env.SKIP_VERSION === '1'
 const problems = []
 
 if (!urlArg) problems.push('thiếu biến URL')
-if (!expectedSha) problems.push('thiếu biến EXPECTED_SHA')
+if (!skipVersion && !expectedSha) problems.push('thiếu biến EXPECTED_SHA')
 
 async function get(path) {
   const target = new URL(path, urlArg)
   return fetch(target, { cache: 'no-store', redirect: 'manual' })
 }
 
-if (urlArg && expectedSha) {
+if (urlArg && (skipVersion || expectedSha)) {
   try {
     const html = await get('/')
     if (html.status !== 200) problems.push(`/ trả HTTP ${html.status}`)
@@ -43,6 +44,7 @@ if (urlArg && expectedSha) {
       }
     }
 
+    if (!skipVersion) {
     const version = await get(`/version.json?ts=${Date.now()}`)
     const versionType = version.headers.get('content-type') || ''
     if (version.status !== 200) {
@@ -63,6 +65,7 @@ if (urlArg && expectedSha) {
         }
       }
     }
+    }
   } catch (error) {
     problems.push(`lỗi khi gọi ${urlArg}: ${error.message}`)
   }
@@ -73,5 +76,5 @@ if (problems.length) {
   for (const problem of problems) console.error(`- ${problem}`)
   process.exitCode = 1
 } else {
-  console.log(`SMOKE OK — ${urlArg} — sha ${expectedSha}`)
+  console.log(`SMOKE OK — ${urlArg} — sha ${expectedSha || '(bỏ qua kiểm tra version)'}`)
 }
