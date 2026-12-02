@@ -10,8 +10,7 @@
     "test": "node --test tests/*.test.mjs",
     "i18n": "node src/i18n/convert.js",
     "preview": "vite preview",
-    "deploy": "npm run build && firebase deploy --only hosting",
-    "deploy:full": "npm run build && firebase deploy"
+    "deploy:rules": "firebase deploy --only firestore:rules"
   },
   "dependencies": {
     "@ffmpeg/ffmpeg": "^0.12.15",
