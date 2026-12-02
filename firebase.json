@@ -11,13 +11,6 @@
     ],
     "cleanUrls": false,
     "trailingSlash": false,
-    "redirects": [
-      {
-        "source": "/:path*",
-        "destination": "https://pixel-normal-edit.vercel.app/:path*",
-        "type": 301
-      }
-    ],
     "rewrites": [
       {
         "source": "**",
@@ -25,6 +18,37 @@
       }
     ],
     "headers": [
+      {
+        "source": "/sw.js",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache, no-store, must-revalidate"
+          },
+          {
+            "key": "Service-Worker-Allowed",
+            "value": "/"
+          }
+        ]
+      },
+      {
+        "source": "/registerSW.js",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache, no-store, must-revalidate"
+          }
+        ]
+      },
+      {
+        "source": "/version.json",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-store, must-revalidate"
+          }
+        ]
+      },
       {
         "source": "/assets/**",
         "headers": [
@@ -48,7 +72,7 @@
         "headers": [
           {
             "key": "Cache-Control",
-            "value": "no-cache"
+            "value": "no-cache, must-revalidate"
           }
         ]
       }

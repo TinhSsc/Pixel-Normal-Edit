@@ -27,6 +27,9 @@ dist-ssr
 .agents/*
 !.agents/AGENTS.md
 
+# CodeGraph (local index + DB, regenerated with `codegraph init`)
+.codegraph/
+
 # Firebase local emulator
 .firebase/
 firebase-debug.log
@@ -58,3 +61,28 @@ scratch-skills2.txt
 tmp-cmd.json
 .vercel
 .env*
+
+# Tools phía người dùng — chạy local, KHÔNG push (chứa ID/token tài khoản)
+tools/
+
+# Chặn nhầm tool setup vào scripts/ (scripts/ chỉ chứa file push được)
+scripts/setup-*.ps1
+scripts/setup-*.sh
+scripts/*.local.*
+
+# File tạm
+*.tmp
+*.bak
+
+# Khoá riêng / service account — TUYỆT ĐỐI không push
+*adminsdk*.json
+*serviceAccount*.json
+serviceAccountKey.json
+*.pem
+*.p12
+*.pfx
+*.key
+*.jks
+
+# Giữ .env.example được track dù có rule .env*
+!.env.example
