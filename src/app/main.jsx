@@ -17,7 +17,12 @@ if (pathParts.length > 0 && ['vi', 'en', 'id', 'ru', 'th'].includes(pathParts[0]
   pathTool = pathParts[0];
 }
 
+// Các trang auth dùng hash (#login, #register, #forgot-password) và nằm trong App.
+const AUTH_ROUTES = ['login', 'register', 'forgot-password'];
+const hashRoute = window.location.hash.replace('#', '');
+
 let tool = pathTool || searchParams.get('tool');
+if (!tool && AUTH_ROUTES.includes(hashRoute)) tool = 'editor';
 
 if (tool) {
   localStorage.setItem('last_visited_tool', tool);

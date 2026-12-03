@@ -78,12 +78,6 @@ function App() {
   }, []);
 
   useEffect(() => {
-    if (AUTH_ROUTES.includes(route)) {
-      navigate('');
-    }
-  }, [route]);
-
-  useEffect(() => {
     // Re-initialize icons when switching routes or rendering
     reloadLucideIcons(50);
 
