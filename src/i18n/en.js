@@ -1317,4 +1317,6 @@ export default {
   "v2w.reasonBig": "large resolution, scaling down first",
   "v2w.reasonSmall": "short video, trying best quality first",
   "v2w.skipped": "skipped first {0} (estimated over)",
+  "app.newVersion": "A new version is ready.",
+  "app.update": "Update",
 };

@@ -1429,6 +1429,8 @@ const MASTER = {
   "v2w.reasonBig": { en: "large resolution, scaling down first", vi: "phân giải lớn, thu nhỏ trước", id: "resolusi besar, perkecil dulu", ru: "большое разрешение, сначала уменьшаем", th: "ความละเอียดสูง ย่อขนาดก่อน" },
   "v2w.reasonSmall": { en: "short video, trying best quality first", vi: "video ngắn/nhẹ, thử nét nhất trước", id: "video pendek, coba kualitas terbaik dulu", ru: "короткое видео, сначала пробуем лучшее качество", th: "วิดีโอสั้น ลองคุณภาพดีที่สุดก่อน" },
   "v2w.skipped": { en: "skipped first {0} (estimated over)", vi: "bỏ qua {0} bước đầu (ước lượng đã vượt)", id: "melewati {0} langkah awal (estimasi berlebih)", ru: "пропущены первые {0} (по оценке превышение)", th: "ข้าม {0} ขั้นตอนแรก (ประเมินว่าเกิน)" },
+  "app.newVersion": { en: "A new version is ready.", vi: "Đã có bản mới.", id: "Versi baru tersedia.", ru: "Доступна новая версия.", th: "มีเวอร์ชันใหม่." },
+  "app.update": { en: "Update", vi: "Cập nhật", id: "Perbarui", ru: "Обновить", th: "อัปเดต" },
 };
 // >>>>>>>>>> END MASTER <<<<<<<<<<
 

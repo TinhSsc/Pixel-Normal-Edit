@@ -1291,4 +1291,6 @@ export default {
   "v2w.reasonBig": "resolusi besar, perkecil dulu",
   "v2w.reasonSmall": "video pendek, coba kualitas terbaik dulu",
   "v2w.skipped": "melewati {0} langkah awal (estimasi berlebih)",
+  "app.newVersion": "Versi baru tersedia.",
+  "app.update": "Perbarui",
 };

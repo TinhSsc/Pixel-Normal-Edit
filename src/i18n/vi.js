@@ -1319,4 +1319,6 @@ export default {
   "v2w.reasonBig": "phân giải lớn, thu nhỏ trước",
   "v2w.reasonSmall": "video ngắn/nhẹ, thử nét nhất trước",
   "v2w.skipped": "bỏ qua {0} bước đầu (ước lượng đã vượt)",
+  "app.newVersion": "Đã có bản mới.",
+  "app.update": "Cập nhật",
 }
