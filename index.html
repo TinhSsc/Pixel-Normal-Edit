@@ -143,7 +143,7 @@
                 tool = pathParts[0];
                 var userLang = (navigator.language || navigator.userLanguage).toLowerCase();
                 var detectedLang = userLang.startsWith('vi') ? 'vi' : 'en';
-                window.location.replace('/' + detectedLang + window.location.pathname + window.location.search);
+                window.location.replace('/' + detectedLang + window.location.pathname + window.location.search + window.location.hash);
                 return;
             }
         } else {
@@ -151,7 +151,7 @@
             if (!searchParams.has('tool') && !searchParams.has('page')) {
                 var userLang = (navigator.language || navigator.userLanguage).toLowerCase();
                 var detectedLang = userLang.startsWith('vi') ? 'vi' : 'en';
-                window.location.replace('/' + detectedLang + '/home' + window.location.search);
+                window.location.replace('/' + detectedLang + '/home' + window.location.search + window.location.hash);
                 return;
             }
         }
@@ -287,6 +287,15 @@
         document.documentElement.classList.remove('animations-enabled');
       } else {
         document.documentElement.classList.add('animations-enabled');
+      }
+    })();
+  </script>
+  <script>
+    // Apply the saved interface scale before styles load to avoid a flash of the default size.
+    (function () {
+      var scale = parseFloat(localStorage.getItem('pixel-edit-ui-scale'));
+      if (scale === 0.85 || scale === 1 || scale === 1.15) {
+        document.documentElement.style.setProperty('--ui-scale', String(scale));
       }
     })();
   </script>

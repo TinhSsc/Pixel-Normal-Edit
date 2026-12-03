@@ -22,7 +22,8 @@ const AUTH_ROUTES = ['login', 'register', 'forgot-password'];
 const hashRoute = window.location.hash.replace('#', '');
 
 let tool = pathTool || searchParams.get('tool');
-if (!tool && AUTH_ROUTES.includes(hashRoute)) tool = 'editor';
+// Auth hash luon duoc uu tien, ke ca khi URL da co /vi/home do redirect ngon ngu.
+if (AUTH_ROUTES.includes(hashRoute)) tool = 'editor';
 
 if (tool) {
   localStorage.setItem('last_visited_tool', tool);
