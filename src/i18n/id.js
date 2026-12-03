@@ -1298,4 +1298,8 @@ export default {
   "settings.uiScaleLarge": "Besar",
   "settings.uiScaleMedium": "Sedang",
   "settings.uiScaleSmall": "Kecil",
+  "download.formatJs": "JS (Skrip gambar)",
+  "format.js": "JS",
+  "format.jsDesc": "Skrip yang menggambar gambar",
+  "status.dlJs": "Skrip JS diunduh.",
 };

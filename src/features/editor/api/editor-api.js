@@ -16,6 +16,7 @@ import { generateWorkspacePngBlob } from '../io/export/export-png.js';
 import { generateWorkspaceWebpBlob } from '../io/export/export-webp.js';
 import { generateWorkspaceJpegBlob } from '../io/export/export-jpeg.js';
 import { generateWorkspaceJsonBlob } from '../io/export/export-json.js';
+import { generateWorkspaceJsBlob } from '../io/export/export-js.js';
 import { exportAnimation } from '../io/export/export-animation.js';
 import { executeCommand, executeCommandBatch } from './command-bus.js';
 import { getElementValue, setElementValue } from '../../../shared/lib/dom-utils.js';
@@ -204,6 +205,7 @@ export const EditorAPI = {
           case 'webp': return await generateWorkspaceWebpBlob(activeTab, options);
           case 'jpeg': return await generateWorkspaceJpegBlob(activeTab, options);
           case 'json': return generateWorkspaceJsonBlob(activeTab);
+          case 'js': return generateWorkspaceJsBlob(activeTab, options);
           default: throw new Error(t('editorApi.unsupportedFormat', format));
         }
       },

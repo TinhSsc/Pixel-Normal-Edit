@@ -28,6 +28,7 @@ import { setupFlipV } from './transforms/flip-v.js';
 import { setupUploadModal } from '../io/upload/upload-modal.js';
 import { exportJpeg, generateWorkspaceJpegBlob } from '../io/export/export-jpeg.js';
 import { exportJson, generateWorkspaceJsonBlob } from '../io/export/export-json.js';
+import { generateWorkspaceJsBlob } from '../io/export/export-js.js';
 import { exportPng, generateWorkspacePngBlob } from '../io/export/export-png.js';
 import { exportWebp, generateWorkspaceWebpBlob } from '../io/export/export-webp.js';
 import { generateSpriteSheetBlob, generateZipBlob, exportSpriteSheet, exportZip, exportAnimation } from '../io/export/export-animation.js';
@@ -312,6 +313,7 @@ export function initEditor() {
                if (format === 'jpeg') return generateWorkspaceJpegBlob(tab, exportOptions);
                if (format === 'webp') return generateWorkspaceWebpBlob(tab, exportOptions);
                if (format === 'json') return generateWorkspaceJsonBlob(tab);
+               if (format === 'js') return generateWorkspaceJsBlob(tab, exportOptions);
                if (format === 'spritesheet') return generateSpriteSheetBlob(tab, exportOptions);
                if (format === 'zip') return generateZipBlob(tab, exportOptions);
                if (format === 'webm' || format === 'gif') {

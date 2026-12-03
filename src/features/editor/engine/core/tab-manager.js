@@ -10,6 +10,7 @@ import { generateWorkspacePngBlob } from '../../io/export/export-png.js';
 import { generateWorkspaceJpegBlob } from '../../io/export/export-jpeg.js';
 import { generateWorkspaceWebpBlob } from '../../io/export/export-webp.js';
 import { generateWorkspaceJsonBlob } from '../../io/export/export-json.js';
+import { generateWorkspaceJsBlob } from '../../io/export/export-js.js';
 import { uploadToDrive, getDriveToken, ensureDriveLogin } from '../../../storage/cloud/drive-api.js';
 import { saveFileToLocalDrive, getCurrentDirectoryHandle } from '../../../storage/local/local-drive.js';
 import { showNotification } from '../../../storage/cloud/drive-ui.js';
@@ -116,6 +117,7 @@ function setHeaderStatus(statusText) {
 async function getBlobForTab(tab) {
   const format = tab.format || 'png';
   if (format === 'json') return new Blob([generateWorkspaceJsonBlob(tab)], { type: 'application/json' });
+  if (format === 'js') return generateWorkspaceJsBlob(tab);
   if (format === 'jpeg') return await generateWorkspaceJpegBlob(tab);
   if (format === 'webp') return await generateWorkspaceWebpBlob(tab);
   return await generateWorkspacePngBlob(tab);

@@ -1252,4 +1252,8 @@ export default {
   "settings.uiScaleLarge": "ใหญ่",
   "settings.uiScaleMedium": "กลาง",
   "settings.uiScaleSmall": "เล็ก",
+  "download.formatJs": "JS (สคริปต์วาดภาพ)",
+  "format.js": "JS",
+  "format.jsDesc": "สคริปต์ที่วาดภาพ",
+  "status.dlJs": "ดาวน์โหลดสคริปต์ JS แล้ว",
 };

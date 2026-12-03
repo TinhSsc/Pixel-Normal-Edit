@@ -1327,4 +1327,8 @@ export default {
   "settings.uiScaleLarge": "Lớn",
   "settings.uiScaleMedium": "Vừa",
   "settings.uiScaleSmall": "Nhỏ",
+  "download.formatJs": "JS (Script vẽ ảnh)",
+  "format.js": "JS",
+  "format.jsDesc": "Script tự vẽ ảnh khi chạy",
+  "status.dlJs": "Đã tải xuống script JS vẽ ảnh.",
 }

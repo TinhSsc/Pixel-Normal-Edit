@@ -1252,4 +1252,8 @@ export default {
   "settings.uiScaleLarge": "Большой",
   "settings.uiScaleMedium": "Средний",
   "settings.uiScaleSmall": "Маленький",
+  "download.formatJs": "JS (Скрипт рисования)",
+  "format.js": "JS",
+  "format.jsDesc": "Скрипт, рисующий изображение",
+  "status.dlJs": "Скачан JS-скрипт.",
 };

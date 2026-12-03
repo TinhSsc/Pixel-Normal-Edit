@@ -5,6 +5,7 @@ import { generateWorkspacePngBlob } from '../../editor/io/export/export-png.js';
 import { generateWorkspaceJpegBlob } from '../../editor/io/export/export-jpeg.js';
 import { generateWorkspaceWebpBlob } from '../../editor/io/export/export-webp.js';
 import { generateWorkspaceJsonBlob } from '../../editor/io/export/export-json.js';
+import { generateWorkspaceJsBlob } from '../../editor/io/export/export-js.js';
 import { handleImageFile, handleJsonFile } from '../../editor/io/upload/upload-modal.js';
 import { t } from '../../../i18n/i18n.js';
 
@@ -468,6 +469,9 @@ export async function exportToDrive(tab, format) {
   } else if (format === 'json') {
     blob = generateWorkspaceJsonBlob(tab);
     ext = 'json';
+  } else if (format === 'js') {
+    blob = generateWorkspaceJsBlob(tab);
+    ext = 'js';
   } else {
     throw new Error(t('driveUi.unsupportedFormat'));
   }

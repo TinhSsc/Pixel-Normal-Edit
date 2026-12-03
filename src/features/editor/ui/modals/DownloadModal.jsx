@@ -67,6 +67,7 @@ const DownloadModal = () => {
                       <FormatButton format="jpeg" icon={ICONS.IMAGE} label={t('download.formatJpg') || "JPG"} desc="Small size" />
                       <FormatButton format="webp" icon={ICONS.IMAGE} label={t('download.formatWebp') || "WEBP"} desc="Web optimized" />
                       <FormatButton format="json" icon={ICONS.FILE_JSON} label={t('download.formatJson') || "JSON"} desc="Project data" />
+                      <FormatButton format="js" icon={ICONS.CODE} label={t('download.formatJs') || "JS"} desc={t('format.jsDesc') || "Draws image when run"} />
                     </div>
                   </div>
 

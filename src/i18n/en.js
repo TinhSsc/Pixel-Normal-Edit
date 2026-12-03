@@ -1325,4 +1325,8 @@ export default {
   "settings.uiScaleLarge": "Large",
   "settings.uiScaleMedium": "Medium",
   "settings.uiScaleSmall": "Small",
+  "download.formatJs": "JS (Image drawing script)",
+  "format.js": "JS",
+  "format.jsDesc": "Script that draws the image",
+  "status.dlJs": "Downloaded JS drawing script.",
 };
