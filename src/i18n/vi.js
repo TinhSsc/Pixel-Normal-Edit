@@ -1321,4 +1321,10 @@ export default {
   "v2w.skipped": "bỏ qua {0} bước đầu (ước lượng đã vượt)",
   "app.newVersion": "Đã có bản mới.",
   "app.update": "Cập nhật",
+  "home.hero.effect": "Hiệu ứng canvas trang trí",
+  "settings.uiScale": "Kích thước giao diện",
+  "settings.uiScaleDesc": "Phóng hoặc thu toàn bộ giao diện. Dùng thay zoom của trình duyệt để giao diện luôn đồng nhất.",
+  "settings.uiScaleLarge": "Lớn",
+  "settings.uiScaleMedium": "Vừa",
+  "settings.uiScaleSmall": "Nhỏ",
 }

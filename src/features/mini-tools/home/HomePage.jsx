@@ -13,6 +13,7 @@
 
 import { useEffect, useState } from 'react';
 import SEOHeader from '../shared/SEOHeader';
+import CanvasHero from '../../../shared/ui/CanvasHero.jsx';
 import { t, getCurrentLang, toggleLang } from '../../../i18n/i18n.js';
 import { reloadLucideIcons } from '../../../shared/dom/lucide-utils';
 import { ICONS } from '../../../shared/ui/icons/icons.js';
@@ -299,6 +300,7 @@ export default function HomePage() {
       <main className="home-main" style={{ maxWidth: '1600px', margin: '0 auto', padding: '80px 24px' }}>
 
         {/* ── Hero Section ─────────────────────────────────── */}
+        <CanvasHero>
         <section className="anim-fade-in" style={{ display: 'flex', alignItems: 'center', gap: '60px', marginBottom: '120px', flexWrap: 'wrap' }}>
           <div style={{ flex: '1 1 500px' }}>
             <div style={{ display: 'inline-block', padding: '6px 12px', background: 'var(--home-primary-tint)', color: 'var(--home-primary)', borderRadius: '20px', fontSize: '13px', fontWeight: 600, marginBottom: '24px' }}>
@@ -372,7 +374,8 @@ export default function HomePage() {
               </div>
             </div>
           </div>
-        </section>
+          </section>
+        </CanvasHero>
 
         {/* ── Products Section ──────────────────────────────── */}
         <section id="products" className="anim-fade-in" style={{ marginBottom: '120px' }}>

@@ -11,6 +11,7 @@ import GoogleButton from '../../shared/ui/GoogleButton.jsx';
 import { loginWithGoogle } from '../auth/logic/firebase/auth-api.js';
 import KeyboardShortcutsTab from '../editor/ui/settings/KeyboardShortcutsTab.jsx';
 import { getCanvasSettings, setCanvasSettings, applyCanvasSettings } from '../editor/engine/core/canvas-settings.js';
+import { UI_SCALE_PRESETS, getUiScale, setUiScale } from './ui-scale.js';
 export default function GlobalSettingsModal() {
   const [currentUser, setCurrentUser] = useState(null);
   const [tabCounterVal, setTabCounterVal] = useState(1);
@@ -23,6 +24,12 @@ export default function GlobalSettingsModal() {
   const [canvasMode, setCanvasMode] = useState(getCanvasSettings().mode);
   const [canvasCheckerColor, setCanvasCheckerColor] = useState(getCanvasSettings().checkerColor);
   const [canvasCheckerSize, setCanvasCheckerSize] = useState(getCanvasSettings().checkerSize);
+  const [uiScale, setUiScaleState] = useState(getUiScale());
+
+  const handleUiScaleChange = (value) => {
+    setUiScale(value);
+    setUiScaleState(value);
+  };
 
   const mcpSessionId = aiStatus ? aiStatus.sessionId : (new URLSearchParams(window.location.search).get('mcp_session') || localStorage.getItem('pixel_mcp_session') || 'unknown-session');
   
@@ -276,7 +283,7 @@ export default function GlobalSettingsModal() {
 
   return (
     <div id="globalSettingsModal" className="modal-overlay" style={{ display: 'none', zIndex: 99999 }}>
-      <div className="modal-content" style={{ maxWidth: '800px', width: '90%', height: '80vh', display: 'flex', flexDirection: 'column' }}>
+      <div className="modal-content" style={{ maxWidth: 'calc(800px / var(--ui-scale, 1))', width: '90%', height: 'calc(80vh / var(--ui-scale, 1))', display: 'flex', flexDirection: 'column' }}>
         <div className="modal-header">
           <h3 style={{ margin: 0, fontSize: '18px' }}>{t('modal.settingsTitle') || 'Cài đặt chung'}</h3>
           <button className="btn" style={{ padding: '4px' }} onClick={() => document.getElementById('globalSettingsModal').style.display = 'none'}>
@@ -365,6 +372,25 @@ export default function GlobalSettingsModal() {
                     <input type="color" id="customGridLineColor" defaultValue="#ffffff" style={{ width: '32px', height: '32px', padding: 0, border: 'none', borderRadius: '6px', cursor: 'pointer', background: 'transparent' }} />
                   </div>
                 </div>
+              </div>
+            </div>
+
+            <div style={{ background: 'var(--color-surface)', padding: '20px', borderRadius: '12px', border: '1px solid var(--color-border)', marginTop: '12px' }}>
+              <div style={{ marginBottom: '6px', fontSize: '15px', fontWeight: 500, color: 'var(--text-primary)' }}>{t('settings.uiScale') || 'Kích thước giao diện'}</div>
+              <div style={{ marginBottom: '16px', fontSize: '12px', color: 'var(--text-muted)', lineHeight: '1.5' }}>{t('settings.uiScaleDesc')}</div>
+              <div style={{ display: 'flex', gap: '8px' }}>
+                {UI_SCALE_PRESETS.map((preset) => (
+                  <button
+                    key={preset.value}
+                    type="button"
+                    className={`btn ${uiScale === preset.value ? 'btn-primary' : ''}`}
+                    style={{ flex: 1, ...(uiScale === preset.value ? {} : { background: 'var(--color-surface-alt)' }) }}
+                    aria-pressed={uiScale === preset.value}
+                    onClick={() => handleUiScaleChange(preset.value)}
+                  >
+                    {t(preset.labelKey)}
+                  </button>
+                ))}
               </div>
             </div>
 

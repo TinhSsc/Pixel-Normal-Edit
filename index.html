@@ -294,7 +294,7 @@
     // Apply the saved interface scale before styles load to avoid a flash of the default size.
     (function () {
       var scale = parseFloat(localStorage.getItem('pixel-edit-ui-scale'));
-      if (scale === 0.85 || scale === 1 || scale === 1.15) {
+      if (scale === 0.8 || scale === 1 || scale === 1.2) {
         document.documentElement.style.setProperty('--ui-scale', String(scale));
       }
     })();

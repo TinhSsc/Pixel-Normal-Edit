@@ -6,6 +6,7 @@ import { VitePWA } from 'vite-plugin-pwa'
 
 // https://vite.dev/config/
 export default defineConfig({
+  resolve: { alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) } },
   // Nhung SHA cua ban build de app tu nhan dien ban cu.
   define: {
     __BUILD_SHA__: JSON.stringify(process.env.GITHUB_SHA || ''),

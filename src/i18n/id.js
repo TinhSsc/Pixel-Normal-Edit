@@ -1293,4 +1293,9 @@ export default {
   "v2w.skipped": "melewati {0} langkah awal (estimasi berlebih)",
   "app.newVersion": "Versi baru tersedia.",
   "app.update": "Perbarui",
+  "settings.uiScale": "Ukuran antarmuka",
+  "settings.uiScaleDesc": "Skalakan seluruh antarmuka. Gunakan ini, bukan zoom browser, agar tampilan tetap konsisten.",
+  "settings.uiScaleLarge": "Besar",
+  "settings.uiScaleMedium": "Sedang",
+  "settings.uiScaleSmall": "Kecil",
 };

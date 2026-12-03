@@ -1247,4 +1247,9 @@ export default {
   "v2w.skipped": "ข้าม {0} ขั้นตอนแรก (ประเมินว่าเกิน)",
   "app.newVersion": "มีเวอร์ชันใหม่.",
   "app.update": "อัปเดต",
+  "settings.uiScale": "ขนาดอินเทอร์เฟซ",
+  "settings.uiScaleDesc": "ปรับขนาดทั้งอินเทอร์เฟซ ใช้แทนการซูมของเบราว์เซอร์เพื่อให้หน้าตาสม่ำเสมอ",
+  "settings.uiScaleLarge": "ใหญ่",
+  "settings.uiScaleMedium": "กลาง",
+  "settings.uiScaleSmall": "เล็ก",
 };

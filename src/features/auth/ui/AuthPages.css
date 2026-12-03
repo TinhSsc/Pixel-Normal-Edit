@@ -2,14 +2,14 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  min-height: 100vh;
+  min-height: calc(100vh / var(--ui-scale, 1));
   background: linear-gradient(135deg, var(--color-bg) 0%, #1e1e24 100%);
   font-family: 'Inter', system-ui, sans-serif;
 }
 
 .auth-card {
   width: 380px;
-  max-width: 90vw;
+  max-width: calc(90vw / var(--ui-scale, 1));
   background: rgba(255, 255, 255, 0.03);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);

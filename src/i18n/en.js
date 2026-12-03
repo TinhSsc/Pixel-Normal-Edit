@@ -1319,4 +1319,10 @@ export default {
   "v2w.skipped": "skipped first {0} (estimated over)",
   "app.newVersion": "A new version is ready.",
   "app.update": "Update",
+  "home.hero.effect": "Decorative canvas effect",
+  "settings.uiScale": "Interface size",
+  "settings.uiScaleDesc": "Scale the whole interface. Use this instead of browser zoom for a consistent look.",
+  "settings.uiScaleLarge": "Large",
+  "settings.uiScaleMedium": "Medium",
+  "settings.uiScaleSmall": "Small",
 };

@@ -1247,4 +1247,9 @@ export default {
   "v2w.skipped": "пропущены первые {0} (по оценке превышение)",
   "app.newVersion": "Доступна новая версия.",
   "app.update": "Обновить",
+  "settings.uiScale": "Размер интерфейса",
+  "settings.uiScaleDesc": "Масштабирует весь интерфейс. Используйте вместо масштабирования браузера для единообразия.",
+  "settings.uiScaleLarge": "Большой",
+  "settings.uiScaleMedium": "Средний",
+  "settings.uiScaleSmall": "Маленький",
 };

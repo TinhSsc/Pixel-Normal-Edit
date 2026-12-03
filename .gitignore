@@ -23,9 +23,11 @@ dist-ssr
 # Local config files
 *.local
 
-# Agent / AI config (session IDs, personal configs)
+# Agent / AI config (session IDs, personal configs); skill dự án được commit
 .agents/*
 !.agents/AGENTS.md
+!.agents/skills/
+!.agents/skills/**
 
 # CodeGraph (local index + DB, regenerated with `codegraph init`)
 .codegraph/
@@ -52,9 +54,9 @@ ui-debug.log
 
 # Project-specific
 .impeccable
+docs/imp/
 DOCS/*
 debug/*
-.agents
 scratch-skills2.txt
 
 # Temp files từ AI commands

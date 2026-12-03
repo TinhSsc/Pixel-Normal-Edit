@@ -4,10 +4,17 @@
   box-sizing: border-box;
 }
 
+:root {
+  /* App-level UI scale, set from Appearance settings (replaces browser zoom). */
+  --ui-scale: 1;
+  zoom: var(--ui-scale, 1);
+}
+
 html, body {
   margin: 0;
   padding: 0;
-  height: 100vh;
+  /* vh/vw resolve against the unzoomed viewport, so divide by the app scale. */
+  height: calc(100vh / var(--ui-scale, 1));
   overflow: hidden;
 }
 
